@@ -1,0 +1,190 @@
+import { StyleSheet, Dimensions } from 'react-native';
+import { theme } from './theme';
+
+const { width, height } = Dimensions.get('window');
+
+export const globalStyles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: theme.colors.background,
+  },
+  safeArea: {
+    flex: 1,
+    backgroundColor: theme.colors.primary,
+  },
+  content: {
+    flex: 1,
+    paddingHorizontal: theme.spacing.md,
+  },
+  card: {
+    backgroundColor: theme.colors.cardBackground,
+    borderRadius: theme.roundness,
+    padding: theme.spacing.md,
+    marginVertical: theme.spacing.sm,
+    shadowColor: theme.colors.shadow,
+    shadowOffset: {
+      width: 0,
+      height: 2,
+    },
+    shadowOpacity: 0.1,
+    shadowRadius: 4,
+    elevation: 3,
+  },
+  button: {
+    backgroundColor: theme.colors.primary,
+    borderRadius: theme.roundness,
+    paddingVertical: theme.spacing.md,
+    paddingHorizontal: theme.spacing.lg,
+    alignItems: 'center',
+    justifyContent: 'center',
+    shadowColor: theme.colors.shadow,
+    shadowOffset: {
+      width: 0,
+      height: 2,
+    },
+    shadowOpacity: 0.2,
+    shadowRadius: 4,
+    elevation: 3,
+  },
+  buttonText: {
+    color: theme.colors.surface,
+    fontSize: 16,
+    fontWeight: '600',
+    fontFamily: 'Poppins-Medium',
+  },
+  secondaryButton: {
+    backgroundColor: 'transparent',
+    borderWidth: 2,
+    borderColor: theme.colors.primary,
+    borderRadius: theme.roundness,
+    paddingVertical: theme.spacing.md,
+    paddingHorizontal: theme.spacing.lg,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  secondaryButtonText: {
+    color: theme.colors.primary,
+    fontSize: 16,
+    fontWeight: '600',
+    fontFamily: 'Poppins-Medium',
+  },
+  input: {
+    backgroundColor: theme.colors.surface,
+    borderRadius: theme.roundness,
+    paddingHorizontal: theme.spacing.md,
+    paddingVertical: theme.spacing.sm,
+    marginVertical: theme.spacing.sm,
+    borderWidth: 1,
+    borderColor: theme.colors.lightPink,
+    fontSize: 16,
+    fontFamily: 'Poppins-Regular',
+  },
+  title: {
+    fontSize: 24,
+    fontWeight: 'bold',
+    color: theme.colors.text,
+    fontFamily: 'Poppins-Bold',
+    marginBottom: theme.spacing.md,
+  },
+  subtitle: {
+    fontSize: 18,
+    fontWeight: '600',
+    color: theme.colors.text,
+    fontFamily: 'Poppins-SemiBold',
+    marginBottom: theme.spacing.sm,
+  },
+  text: {
+    fontSize: 16,
+    color: theme.colors.text,
+    fontFamily: 'Poppins-Regular',
+  },
+  smallText: {
+    fontSize: 14,
+    color: theme.colors.placeholder,
+    fontFamily: 'Poppins-Regular',
+  },
+  centerContent: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  row: {
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
+  spaceBetween: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+  },
+  gradientBackground: {
+    flex: 1,
+    backgroundColor: theme.colors.gradientStart,
+  },
+  header: {
+    backgroundColor: theme.colors.primary,
+    paddingTop: 50,
+    paddingBottom: theme.spacing.md,
+    paddingHorizontal: theme.spacing.md,
+    borderBottomLeftRadius: 20,
+    borderBottomRightRadius: 20,
+  },
+  headerTitle: {
+    fontSize: 20,
+    fontWeight: 'bold',
+    color: theme.colors.surface,
+    fontFamily: 'Poppins-Bold',
+  },
+  tabBar: {
+    backgroundColor: theme.colors.surface,
+    borderTopWidth: 1,
+    borderTopColor: theme.colors.lightPink,
+    paddingTop: theme.spacing.sm,
+    paddingBottom: theme.spacing.sm,
+    height: 60,
+  },
+  tabLabel: {
+    fontSize: 12,
+    fontFamily: 'Poppins-Medium',
+    marginTop: 4,
+  },
+  searchBar: {
+    backgroundColor: theme.colors.surface,
+    borderRadius: 25,
+    paddingHorizontal: theme.spacing.md,
+    paddingVertical: theme.spacing.sm,
+    marginVertical: theme.spacing.md,
+    flexDirection: 'row',
+    alignItems: 'center',
+    shadowColor: theme.colors.shadow,
+    shadowOffset: {
+      width: 0,
+      height: 1,
+    },
+    shadowOpacity: 0.1,
+    shadowRadius: 2,
+    elevation: 2,
+  },
+  floatingButton: {
+    position: 'absolute',
+    bottom: 20,
+    right: 20,
+    width: 56,
+    height: 56,
+    borderRadius: 28,
+    backgroundColor: theme.colors.primary,
+    justifyContent: 'center',
+    alignItems: 'center',
+    shadowColor: theme.colors.shadow,
+    shadowOffset: {
+      width: 0,
+      height: 4,
+    },
+    shadowOpacity: 0.3,
+    shadowRadius: 8,
+    elevation: 8,
+  },
+});
+
+export const screenWidth = width;
+export const screenHeight = height;
